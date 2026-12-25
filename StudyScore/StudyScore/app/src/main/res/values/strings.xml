@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudyScore</string>
+    <string name="screen_title">Результат контрольной</string>
+    <string name="screen_description">Узнайте процент правильных ответов и оценку.</string>
+    <string name="total_label">Всего заданий</string>
+    <string name="total_hint">Например, 20</string>
+    <string name="correct_label">Правильных ответов</string>
+    <string name="correct_hint">Например, 17</string>
+    <string name="calculate">Рассчитать</string>
+    <string name="reset">Сбросить</string>
+    <string name="result_label">Ваш результат</string>
+    <string name="grade_value">Оценка: %1$d</string>
+    <string name="scale_title">Учебная шкала</string>
+    <string name="scale_description" formatted="false">90–100% — 5\n75–89.9% — 4\n50–74.9% — 3\n0–49.9% — 2</string>
+    <string name="scale_note">Это условная шкала приложения, не официальный критерий оценивания.</string>
+    <string name="error_empty_total">Введите количество заданий.</string>
+    <string name="error_invalid_total">Количество заданий: целое число от 1 до 10 000.</string>
+    <string name="error_empty_correct">Введите количество правильных ответов.</string>
+    <string name="error_invalid_correct">Правильных ответов должно быть от 0 до числа заданий.</string>
+</resources>
